@@ -55,10 +55,6 @@ The purpose of a recommendation system basically is to search for content that w
 # About this project:
 
 This is a streamlit web application that can recommend various kinds of similar movies based on an user interest.
-here is a demo,
-
-* [Click here to run it live on server](https://movie-recommeder-system.herokuapp.com/)
-
 
 # Demo:
 
@@ -91,7 +87,8 @@ here is a demo,
 Clone the repository
 
 ```bash
-https://github.com/entbappy/Movie-Recommender-System-Using-Machine-Learning.git
+https://github.com/koushik1124/Movie-Recommender-System.git
+
 ```
 ### STEP 01- Create a conda environment after opening the repository
 
@@ -119,12 +116,4 @@ Movie Recommender System Data Analysis.ipynb
 Now run,
 ```bash
 streamlit run app.py
-```
-
-
-```bash
-Author: Bappy Ahmed
-Data Scientist
-Email: entbappy73@gmail.com
-
 ```
