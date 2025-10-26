@@ -1,0 +1,123 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django / Flask
+*.log
+local_settings.py
+instance/
+.webassets-cache
+
+# Databases
+db.sqlite3
+db.sqlite3-journal
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE / Editor settings
+.idea/
+.vscode/
+.spyderproject
+.spyproject
+.ropeproject
+
+# mypy / Pyre
+.mypy_cache/
+.pyre/
+.dmypy.json
+dmypy.json
+
+# mkdocs documentation
+/site
+
+# PyBuilder
+target/
+
+# Secrets / API keys
+configs/secrets.yaml
+api_keys.txt
+*.pkl
+*.csv
+
+# Local artifacts and model outputs
+artifacts/
+uploads/
+tmp/
+temp/
+output/
+__data__/
+
+# Streamlit cache
+.streamlit/
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Local editable packages
+-e .
